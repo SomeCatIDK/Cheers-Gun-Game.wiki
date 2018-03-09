@@ -7,7 +7,7 @@ It is designed to emulate the popular Gun Game game mode from the COD Series.
 
 ### Getting Started:
 
-Please continue to the [Installation](https://github.com/Graybad1/Gun-Game/wiki/Installation) page to get started with this plugin!
+Please continue to the [Installation](https://github.com/ChubbyQuokka/Cheers-Gun-Game/wiki/Installation) page to get started with this plugin!
 
 ### Features:
 
