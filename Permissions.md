@@ -1,5 +1,5 @@
 In this plugin, permissions are given in levels, I recommend low for players, medium for moderators, and high for admins.
-Go to the [Commands](https://github.com/Graybad1/Gun-Game/wiki/Command-List) page to see what commands require each permission.
+Go to the [Commands](https://github.com/ChubbyQuokka/Cheers-Gun-Game/wiki/Command-List) page to see what commands require each permission.
 
 NOTE: If multiple permission levels are specified, either through group inheritance or just accidentally writing more than one, the highest will be used.
 
